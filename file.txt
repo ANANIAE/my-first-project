@@ -1,0 +1,6 @@
+anania,89, 'software
+abigia,90
+mahlet,78
+amanuel,67
+kirubel,99
+these are thhe 2nd year software students
