@@ -20,7 +20,7 @@ with open("file.txt","r") as file:
     # search fiile
 search_name=input("enter the name")
 try:
-    with open("file.txt","r") as file:
+    with open("file.txt ","r") as file:
         found=False
         for line in file:
             student_name=line.strip().split(",")[0]
